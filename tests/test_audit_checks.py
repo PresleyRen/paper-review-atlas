@@ -74,7 +74,7 @@ class FixtureCase(unittest.TestCase):
 
 class SafePathTests(FixtureCase):
     def test_rooted_relative_and_inside_absolute_paths(self):
-        expected = self.root / "manuscript.md"
+        expected = (self.root / "manuscript.md").resolve(strict=True)
         self.assertEqual(audit.resolve_under_root(self.root, "manuscript.md"), expected)
         self.assertEqual(audit.resolve_under_root(self.root, expected), expected)
 

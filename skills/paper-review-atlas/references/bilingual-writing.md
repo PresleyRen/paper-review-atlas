@@ -130,3 +130,17 @@ Close a writing finding after checking the revised passage in context and confir
 When repetition is suspected, count the repeated words, sentence openings or transitions in the inspected span and show locations before recommending deletion. Those counts describe the text, not its author's identity. A rhetorical variation is useful only when it improves the reader's understanding. Retain clear sentences rather than always generating a replacement.
 
 Preserve an explicitly requested author style, section purpose and glossary. For long documents, keep an edited/remaining section ledger and revisit terminology, quantities and references across section boundaries. Source-format edits must protect citation keys, equation labels, custom macros, Typst functions and Hayagriva entries. Compile and render when those tools are available; report separately what text was changed and what build was run.
+
+## Section-by-section revision and bilingual review
+
+When an author requests successive, evidence-linked sections, review the current section in the context of its neighbors. Use these acceptance checks and record decisions that affect the text.
+
+| Dimension | What to verify |
+|---|---|
+| Purpose and sequence | State the one question this section answers. Trace why each paragraph follows the preceding one and what question it leaves for the next. Express the intent flow using the paper's actual concepts. |
+| Claim and evidence | Link each substantive sentence to the matching proposition, assumption, figure panel, table row, experiment or source passage. Distinguish new findings, established mechanisms and the authors' deductions. |
+| Citation fit and access | Classify the role of each reference as direct prior work, technical background or a methodological analogy. Compare the cited clause with an identifiable passage in the original work and record the version, section, page, equation or short excerpt. When full text is required, seek the publisher copy or a legitimate author copy. If unavailable, flag the unsupported clause and preserve attribution. During authorized revision, narrow the claim or find a verified source for it. An abstract match alone cannot pass a full-text requirement. |
+| Citation placement and format | Verify authors, title, publication details and available identifiers against the official record. Attach the key to the supported clause, then inspect the rendered citation, ordering, punctuation and bibliography entry under the manuscript's actual style. |
+| Scope and comparisons | Preserve endpoint, comparator, denominator, units, conditions and direction. Keep conditional guarantees distinct from empirical observations. Confirm that compared subsets agree before using one result to explain another. |
+| Prose and bilingual meaning | Give each sentence a job. Replace generic praise, unsupported novelty, empty transitions and anticipatory defenses with the grounded claim or delete them. Retain qualifications that change the result. Compare both languages for subject, attribution, quantifiers, direction and technical terms. |
+| Delivery | Show the intent flow, specific keep/change reasons and the evidence read together, at the requested sentence or paragraph granularity. For requested edits, return the revised passage. Keep translation and review notes separate from submission text. |
