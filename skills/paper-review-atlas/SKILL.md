@@ -39,6 +39,8 @@ Load only relevant references after the two core references. A `full` review nor
 
 Use `atlas.py locate ID_OR_TOPIC` to retrieve the exact source feature, complementary lanes, implementation and gap repair routes. The installed `config/features.json` maps all 63 inventoried modules to 239 specific facets; `config/gaps.json` records open development tasks. A full review follows the applicable capabilities, not an arbitrary quota of upstream tools.
 
+For successive section revisions (逐节修订、意图流、中英对照), use the [section-by-section checks](references/bilingual-writing.md#section-by-section-revision-and-bilingual-review) in the writing pass. For review only, identify the affected passages and explain the evidence. Supply a revision or translation only when requested.
+
 For `full` and `quick`, read [reviewer-priorities.md](references/reviewer-priorities.md) before forming a verdict. Keep scientific support, contribution, venue fit and presentation distinct.
 
 ### Capability-specific references
